@@ -4,7 +4,7 @@ Release artifact for:
 **"When Does EEG–fNIRS Fusion Help? A Multi-Dataset Benchmark of Modality Gains,
 Evaluation Protocols, and Prediction Reliability"**
 
-Manuscript sources (three venue versions) and compiled PDFs are in `manuscript/`.
+The manuscript itself is distributed separately (arXiv); this repository carries the code, data artifacts, and results behind every claim.
 
 ## Frozen evidence base
 
@@ -47,8 +47,6 @@ analysis/             frozen analysis tables (CSV/JSON) feeding every table/figu
 scripts/              figure generation + statistics + inventory rebuild scripts
 fig_redesign/         redesigned figure generators (matrices, flow diagram)
 figures/              the 30 figure assets referenced in the manuscript
-manuscript/           main.tex (IEEE-access-style), main_if.tex (Information Fusion),
-                      main_icme.tex (ICME short version), compiled PDFs
 docs/                 experiment-request and revision-status documents of record
 ```
 
