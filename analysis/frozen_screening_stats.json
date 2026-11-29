@@ -1,0 +1,46 @@
+{
+  "n_strata_total": 264,
+  "n_strata_excl_clock": 264,
+  "primary_excl_clock": {
+    "label": "excl_clock",
+    "n_strata": 264,
+    "spearman_rho": 0.3864,
+    "spearman_p": 7.929736534955489e-11,
+    "perm_null_mean": 0.549,
+    "perm_null_q95": 0.6077,
+    "perm_p": 1.0,
+    "partial_spearman_rho": 0.4531,
+    "partial_spearman_p": 9.111800001446646e-15,
+    "loto_nested_acc": 0.625,
+    "loto_nested_n": 264,
+    "loto_nested_binom_p": 5.823584786700742e-05,
+    "fixed6pp_acc_insample": 0.4848
+  },
+  "sensitivity_full": {
+    "label": "full",
+    "n_strata": 264,
+    "spearman_rho": 0.3864,
+    "spearman_p": 7.929736534955489e-11,
+    "perm_null_mean": 0.549,
+    "perm_null_q95": 0.6077,
+    "perm_p": 1.0,
+    "partial_spearman_rho": 0.4531,
+    "partial_spearman_p": 9.111800001446646e-15,
+    "loto_nested_acc": 0.625,
+    "loto_nested_n": 264,
+    "loto_nested_binom_p": 5.823584786700742e-05,
+    "fixed6pp_acc_insample": 0.4848
+  },
+  "external_validation": {
+    "fit_shin_hefmi_test_ds7": {
+      "theta": 0.0,
+      "acc": 0.0952,
+      "n_test": 105
+    },
+    "fit_ds7_test_shin_hefmi": {
+      "theta": 7.0,
+      "acc": 0.4403,
+      "n_test": 159
+    }
+  }
+}
