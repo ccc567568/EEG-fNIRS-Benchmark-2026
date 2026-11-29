@@ -4,7 +4,7 @@ Release artifact for:
 **"When Does EEG–fNIRS Fusion Help? A Multi-Dataset Benchmark of Modality Gains,
 Evaluation Protocols, and Prediction Reliability"**
 
-The manuscript itself is distributed separately (arXiv); this repository carries the code, data artifacts, and results behind every claim.
+The manuscript itself is distributed separately (arXiv); this repository carries the code and results behind every claim; the frozen result ledger itself is distributed separately (see below).
 
 ## Frozen evidence base
 
@@ -12,9 +12,11 @@ All headline numbers in the paper are recomputed from one frozen artifact:
 
 | file | content |
 |---|---|
-| `data/frozen_final/frozen_admitted.jsonl.gz` | 181,236 admitted unique result records (the single frozen ledger) |
-| `data/frozen_final/reconciliation_summary.json` | measured admission decomposition: 242,229 raw lines → 181,236 admitted (Table II / reconciliation figure) |
-| `data/frozen_final/superseded_collisions.jsonl.gz` | the 8,613 cross-host divergent-collision records adjudicated out, with the surviving sibling identity for each |
+| artifact | content | distribution |
+|---|---|---|
+| `frozen_admitted.jsonl.gz` | 181,236 admitted unique result records (the single frozen ledger) | Zenodo archive, DOI pending — the analysis tables in `analysis/` below are all derived from it and are included here |
+| `reconciliation_summary.json` | measured admission decomposition: 242,229 raw lines → 181,236 admitted (Table II / reconciliation figure) | same |
+| `superseded_collisions.jsonl.gz` | the 8,613 cross-host divergent-collision records adjudicated out, with the surviving sibling identity for each | same |
 
 Admission rules (deterministic): a record is admitted only when it carries valid
 finite test metrics, a completed training checkpoint, and a clean early-stop
@@ -42,7 +44,6 @@ Every figure in the paper is regenerated from these artifacts by the scripts in
 ## Directory layout
 
 ```
-data/frozen_final/    frozen ledger + reconciliation outputs
 analysis/             frozen analysis tables (CSV/JSON) feeding every table/figure
 scripts/              figure generation + statistics + inventory rebuild scripts
 fig_redesign/         redesigned figure generators (matrices, flow diagram)
